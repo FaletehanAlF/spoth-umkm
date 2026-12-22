@@ -26,7 +26,9 @@ const MakerPage = lazy(() => import('./components/MakerPage').then((module) => (
 function PageFallback() {
   return (
     <div className="loading-screen" role="status" aria-label="Memuat halaman">
-      <LoadingMark />
+      <div className="loading-panel">
+        <LoadingMark />
+      </div>
     </div>
   )
 }
@@ -58,10 +60,9 @@ export default function App() {
     return () => window.removeEventListener('popstate', onPopState)
   }, [])
 
-  if (loading) return <LoadingScreen onDone={finishLoading} />
-
   return (
     <>
+      {loading && <LoadingScreen onDone={finishLoading} />}
       <a className="skip-link" href="#main">Lewati ke konten utama</a>
       <Header />
       <main id="main">
