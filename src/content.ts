@@ -9,9 +9,6 @@ export const links = {
   instagram: 'https://www.instagram.com/faalen_portofolio/?hl=en',
 
   whatsapp: 'https://wa.me/6281219010664',
-
-  demoTenant: 'https://youtube.com/shorts/asXFhp6Clo0?si=fpTV6qRNsdcXDeh9',
-  demoOwner: 'https://youtu.be/G4s-2eZ3sZY',
 }
 
 export type IconName =
