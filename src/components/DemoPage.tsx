@@ -21,7 +21,7 @@ const demos: DemoItem[] = [
       'Dari mencari lapak, memeriksa jadwal dan biaya, membayar, sampai E-Pass terbit setelah lunas.',
     poster: '/app/demo-penyewa.webp',
     posterAlt: 'Cuplikan video demo alur penyewa di aplikasi Spoth UMKM',
-    src: '/videos/demo-penyewa.mp4',
+    src: 'https://res.cloudinary.com/bsu3p6yn/video/upload/v1798000323/spoth-umkm/demo/demo-penyewa.mp4',
   },
   {
     role: 'Pemilik',
@@ -31,7 +31,7 @@ const demos: DemoItem[] = [
       'Mendaftarkan lapak dan foto, mengatur paket harga, memantau pesanan, sampai membalas penyewa.',
     poster: '/app/demo-pemilik.webp',
     posterAlt: 'Cuplikan video demo alur pemilik lapak di aplikasi Spoth UMKM',
-    src: '/videos/demo-pemilik.mp4',
+    src: 'https://res.cloudinary.com/bsu3p6yn/video/upload/v1798000301/spoth-umkm/demo/demo-pemilik.mp4',
   },
 ]
 
