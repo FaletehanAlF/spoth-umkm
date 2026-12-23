@@ -10,24 +10,24 @@ const tenantSteps: { icon: IconName; title: string; detail: string; note: string
     icon: 'search',
     title: 'Cari lapak yang cocok',
     detail: 'Cari berdasarkan kata kunci, kategori, kecamatan, rentang harga, dan durasi sewa. Hasilnya bisa diurutkan.',
-    note: 'Harian, mingguan, atau bulanan',
+    note: 'Paket mingguan atau bulanan',
   },
   {
     icon: 'calendar',
     title: 'Cek jadwal dan biaya',
-    detail: 'Lihat foto, fasilitas, alamat, peta, dan tanggal yang sudah terpakai. Aplikasi menolak pesanan yang bentrok dengan jadwal aktif.',
+    detail: 'Lihat foto, alamat, peta, harga, dan tanggal yang sudah terpakai. Aplikasi menolak pesanan yang bentrok dengan jadwal aktif.',
     note: 'Jadwal dicek otomatis',
   },
   {
     icon: 'wallet',
     title: 'Pesan dan bayar',
-    detail: 'Pratinjau biaya muncul sebelum pesanan dikirim. Pembayaran memakai Midtrans Snap tanpa keluar aplikasi.',
+    detail: 'Pratinjau biaya muncul sebelum pesanan dikirim. Pembayaran diproses lewat Midtrans Snap.',
     note: 'Biaya admin Rp2.000',
   },
   {
     icon: 'qr',
     title: 'Tunjukkan E-Pass',
-    detail: 'Setelah pesanan lunas, kode booking dan QR terbit otomatis. Bukti sewa tersimpan di riwayat penyewaan.',
+    detail: 'Setelah pesanan lunas, kode booking dan QR terbit otomatis. Bukti sewa tersimpan di riwayat, dan chat dengan pemilik tetap bisa dibuka.',
     note: 'QR siap tunjuk',
   },
 ]
@@ -48,7 +48,7 @@ const ownerSteps: { icon: IconName; title: string; detail: string; note: string 
   {
     icon: 'shield',
     title: 'Pantau pesanan',
-    detail: 'Dashboard menampilkan jumlah tempat, pesanan menunggu, pesanan lunas, pendapatan, dan grafik enam bulan terakhir.',
+    detail: 'Dashboard menampilkan jumlah tempat, pesanan menunggu, pesanan lunas, pendapatan, dan grafik enam bulan terakhir. Notifikasi pesanan baru muncul di ikon lonceng.',
     note: 'Semua dalam satu layar',
   },
   {
